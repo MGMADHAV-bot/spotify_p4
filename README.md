@@ -1,6 +1,7 @@
 # Spotify Advanced SQL Project and Query Optimization P-4
 Project Category: Advanced
 
+<img width="1600" height="900" alt="spotify_logo" src="https://github.com/user-attachments/assets/a76f6630-7566-49a2-b609-e16cb1820b78" />
 
 
 
